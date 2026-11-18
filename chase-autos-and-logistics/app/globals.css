@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Poppins", "Inter", system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-white text-navy-900 antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display tracking-tight text-navy-900;
+  }
+
+  ::selection {
+    @apply bg-brand-red/90 text-white;
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-5 py-3 text-sm font-semibold transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .btn-primary {
+    @apply btn bg-brand-red text-white shadow-soft hover:bg-brand-redDark focus-visible:ring-brand-red;
+  }
+
+  .btn-navy {
+    @apply btn bg-navy text-white hover:bg-navy-800 focus-visible:ring-navy;
+  }
+
+  .btn-outline {
+    @apply btn border border-navy-200 bg-white text-navy-900 hover:border-navy-900 hover:bg-navy-50 focus-visible:ring-navy;
+  }
+
+  .btn-ghost {
+    @apply btn text-navy-700 hover:bg-navy-50;
+  }
+
+  .input {
+    @apply w-full rounded-xl border border-navy-200 bg-white px-4 py-3 text-sm text-navy-900 shadow-sm outline-none transition placeholder:text-navy-300 focus:border-navy-700 focus:ring-2 focus:ring-navy-700/15 disabled:bg-navy-50;
+  }
+
+  .label {
+    @apply mb-1.5 block text-sm font-medium text-navy-800;
+  }
+
+  .card {
+    @apply rounded-2xl border border-navy-100 bg-white shadow-soft;
+  }
+
+  .badge {
+    @apply inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-semibold;
+  }
+
+  .table-wrap {
+    @apply w-full overflow-x-auto rounded-2xl border border-navy-100 bg-white;
+  }
+
+  .table {
+    @apply w-full min-w-[640px] text-left text-sm;
+  }
+
+  .table thead {
+    @apply bg-navy-50 text-xs uppercase tracking-wide text-navy-500;
+  }
+
+  .table th {
+    @apply px-4 py-3 font-semibold;
+  }
+
+  .table td {
+    @apply border-t border-navy-100 px-4 py-3 text-navy-800;
+  }
+
+  .skeleton {
+    @apply relative overflow-hidden rounded-lg bg-navy-100;
+  }
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: rgba(7, 27, 58, 0.25);
+  border-radius: 999px;
+}

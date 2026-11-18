@@ -1,0 +1,284 @@
+﻿
+> charles-auto@1.0.0 build
+> next build
+
+⚠ No build cache found. Please configure build caching for faster rebuilds. Read more: https://nextjs.org/docs/messages/no-cache
+Attention: Next.js now collects completely anonymous telemetry regarding usage.
+This information is used to shape Next.js' roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+https://nextjs.org/telemetry
+
+   ▲ Next.js 15.5.29
+   - Environments: .env.local
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully in 53s
+   Skipping linting
+   Checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/69) ...
+   Generating static pages (17/69) 
+   Generating static pages (34/69) 
+   Generating static pages (51/69) 
+npm.cmd : [SETTINGS_ERROR] MongooseServerSelectionError: connect ECONNREFUSED 127.0.0.1:27017
+At line:15 char:4188
++ ... pgrep\bin'; & "C:\Program Files\nodejs\npm.cmd" run build 2>&1 | Tee- ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([SETTINGS_ERROR...127.0.0.1:27017:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+    at <unknown> (MongooseServerSelectionError: connect ECONNREFUSED 127.0.0.1:27017) {
+  errorLabelSet: Set(0) {},
+  reason: [TopologyDescription],
+  code: undefined,
+  [cause]: [TopologyDescription]
+}
+[SETTINGS_ERROR] MongooseServerSelectionError: connect ECONNREFUSED 127.0.0.1:27017
+    at <unknown> (MongooseServerSelectionError: connect ECONNREFUSED 127.0.0.1:27017) {
+  errorLabelSet: Set(0) {},
+  reason: [TopologyDescription],
+  code: undefined,
+  [cause]: [TopologyDescription]
+}
+[SETTINGS_ERROR] MongooseServerSelectionError: connect ECONNREFUSED 127.0.0.1:27017
+    at <unknown> (MongooseServerSelectionError: connect ECONNREFUSED 127.0.0.1:27017) {
+  errorLabelSet: Set(0) {},
+  reason: [TopologyDescription],
+  code: undefined,
+  [cause]: [TopologyDescription]
+}
+[SETTINGS_ERROR] MongooseServerSelectionError: connect ECONNREFUSED 127.0.0.1:27017
+    at <unknown> (MongooseServerSelectionError: connect ECONNREFUSED 127.0.0.1:27017) {
+  errorLabelSet: Set(0) {},
+  reason: [TopologyDescription],
+  code: undefined,
+  [cause]: [TopologyDescription]
+}
+[SETTINGS_ERROR] MongooseServerSelectionError: connect ECONNREFUSED 127.0.0.1:27017
+    at <unknown> (MongooseServerSelectionError: connect ECONNREFUSED 127.0.0.1:27017) {
+  errorLabelSet: Set(0) {},
+  reason: [TopologyDescription],
+  code: undefined,
+  [cause]: [TopologyDescription]
+}
+[SETTINGS_ERROR] MongooseServerSelectionError: connect ECONNREFUSED 127.0.0.1:27017
+    at <unknown> (MongooseServerSelectionError: connect ECONNREFUSED 127.0.0.1:27017) {
+  errorLabelSet: Set(0) {},
+  reason: [TopologyDescription],
+  code: undefined,
+  [cause]: [TopologyDescription]
+}
+[SETTINGS_ERROR] MongooseServerSelectionError: connect ECONNREFUSED 127.0.0.1:27017
+    at <unknown> (MongooseServerSelectionError: connect ECONNREFUSED 127.0.0.1:27017) {
+  errorLabelSet: Set(0) {},
+  reason: [TopologyDescription],
+  code: undefined,
+  [cause]: [TopologyDescription]
+}
+[SETTINGS_ERROR] MongooseServerSelectionError: connect ECONNREFUSED 127.0.0.1:27017
+    at <unknown> (MongooseServerSelectionError: connect ECONNREFUSED 127.0.0.1:27017) {
+  errorLabelSet: Set(0) {},
+  reason: [TopologyDescription],
+  code: undefined,
+  [cause]: [TopologyDescription]
+}
+[SETTINGS_ERROR] MongooseServerSelectionError: connect ECONNREFUSED 127.0.0.1:27017
+    at <unknown> (MongooseServerSelectionError: connect ECONNREFUSED 127.0.0.1:27017) {
+  errorLabelSet: Set(0) {},
+  reason: [TopologyDescription],
+  code: undefined,
+  [cause]: [TopologyDescription]
+}
+[SETTINGS_ERROR] MongooseServerSelectionError: connect ECONNREFUSED 127.0.0.1:27017
+    at <unknown> (MongooseServerSelectionError: connect ECONNREFUSED 127.0.0.1:27017)
+    at async h (C:\Users\User\OneDrive\Desktop\CHARLES AUTO\charles-auto\.next\server\chunks\46.js:1:10396)
+    at async j (C:\Users\User\OneDrive\Desktop\CHARLES AUTO\charles-auto\.next\server\app\api\cart\route.js:1:7421)
+    at async k (C:\Users\User\OneDrive\Desktop\CHARLES AUTO\charles-auto\.next\server\app\api\cart\route.js:1:10698) {
+  errorLabelSet: Set(0) {},
+  reason: [TopologyDescription],
+  code: undefined,
+  [cause]: [TopologyDescription]
+}
+[SETTINGS_ERROR] MongooseServerSelectionError: connect ECONNREFUSED 127.0.0.1:27017
+    at <unknown> (MongooseServerSelectionError: connect ECONNREFUSED 127.0.0.1:27017) {
+  errorLabelSet: Set(0) {},
+  reason: [TopologyDescription],
+  code: undefined,
+  [cause]: [TopologyDescription]
+}
+[SETTINGS_ERROR] MongooseServerSelectionError: connect ECONNREFUSED 127.0.0.1:27017
+    at <unknown> (MongooseServerSelectionError: connect ECONNREFUSED 127.0.0.1:27017) {
+  errorLabelSet: Set(0) {},
+  reason: [TopologyDescription],
+  code: undefined,
+  [cause]: [TopologyDescription]
+}
+[SETTINGS_ERROR] MongooseServerSelectionError: connect ECONNREFUSED 127.0.0.1:27017
+    at <unknown> (MongooseServerSelectionError: connect ECONNREFUSED 127.0.0.1:27017) {
+  errorLabelSet: Set(0) {},
+  reason: [TopologyDescription],
+  code: undefined,
+  [cause]: [TopologyDescription]
+}
+[SETTINGS_ERROR] MongooseServerSelectionError: connect ECONNREFUSED 127.0.0.1:27017
+    at <unknown> (MongooseServerSelectionError: connect ECONNREFUSED 127.0.0.1:27017) {
+  errorLabelSet: Set(0) {},
+  reason: [TopologyDescription],
+  code: undefined,
+  [cause]: [TopologyDescription]
+}
+[SETTINGS_ERROR] MongooseServerSelectionError: connect ECONNREFUSED 127.0.0.1:27017
+    at <unknown> (MongooseServerSelectionError: connect ECONNREFUSED 127.0.0.1:27017) {
+  errorLabelSet: Set(0) {},
+  reason: [TopologyDescription],
+  code: undefined,
+  [cause]: [TopologyDescription]
+}
+[SETTINGS_ERROR] MongooseServerSelectionError: connect ECONNREFUSED 127.0.0.1:27017
+    at <unknown> (MongooseServerSelectionError: connect ECONNREFUSED 127.0.0.1:27017) {
+  errorLabelSet: Set(0) {},
+  reason: [TopologyDescription],
+  code: undefined,
+  [cause]: [TopologyDescription]
+}
+[SETTINGS_ERROR] MongooseServerSelectionError: connect ECONNREFUSED 127.0.0.1:27017
+    at <unknown> (MongooseServerSelectionError: connect ECONNREFUSED 127.0.0.1:27017) {
+  errorLabelSet: Set(0) {},
+  reason: [TopologyDescription],
+  code: undefined,
+  [cause]: [TopologyDescription]
+}
+[SETTINGS_ERROR] MongooseServerSelectionError: connect ECONNREFUSED 127.0.0.1:27017
+    at <unknown> (MongooseServerSelectionError: connect ECONNREFUSED 127.0.0.1:27017) {
+  errorLabelSet: Set(0) {},
+  reason: [TopologyDescription],
+  code: undefined,
+  [cause]: [TopologyDescription]
+}
+ ✓ Generating static pages (69/69)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                                 Size  First Load JS
+┌ ƒ /                                      183 B         119 kB
+├ ○ /_not-found                             1 kB         104 kB
+├ ƒ /about-us                              178 B         106 kB
+├ ƒ /admin                               2.23 kB         232 kB
+├ ƒ /admin/activity                       2.6 kB         115 kB
+├ ƒ /admin/cars                          7.61 kB         120 kB
+├ ƒ /admin/cars/[id]/edit                  190 B         136 kB
+├ ƒ /admin/cars/new                        179 B         136 kB
+├ ƒ /admin/categories                    5.47 kB         136 kB
+├ ƒ /admin/content                       5.55 kB         118 kB
+├ ƒ /admin/coupons                       3.83 kB         134 kB
+├ ƒ /admin/customers                     7.67 kB         120 kB
+├ ƒ /admin/electronics                   7.61 kB         120 kB
+├ ƒ /admin/electronics/[id]/edit           189 B         136 kB
+├ ƒ /admin/electronics/new                 178 B         136 kB
+├ ƒ /admin/notifications                 4.27 kB         117 kB
+├ ƒ /admin/orders                        2.96 kB         116 kB
+├ ƒ /admin/orders/[id]                   5.61 kB         118 kB
+├ ƒ /admin/payments                      2.96 kB         116 kB
+├ ƒ /admin/preorders                      2.6 kB         115 kB
+├ ƒ /admin/preorders/[id]                5.66 kB         118 kB
+├ ƒ /admin/reports                       3.45 kB         233 kB
+├ ƒ /admin/reviews                       7.19 kB         120 kB
+├ ƒ /admin/settings                      2.33 kB         133 kB
+├ ƒ /admin/shipments                      8.1 kB         121 kB
+├ ƒ /admin/staff                         5.58 kB         136 kB
+├ ƒ /admin/tickets                        2.6 kB         115 kB
+├ ƒ /admin/tickets/[id]                  5.64 kB         118 kB
+├ ƒ /api/admin/activity                    274 B         103 kB
+├ ƒ /api/admin/cars                        274 B         103 kB
+├ ƒ /api/admin/cars/[id]                   274 B         103 kB
+├ ƒ /api/admin/categories                  274 B         103 kB
+├ ƒ /api/admin/categories/[id]             274 B         103 kB
+├ ƒ /api/admin/content                     274 B         103 kB
+├ ƒ /api/admin/coupons                     274 B         103 kB
+├ ƒ /api/admin/coupons/[id]                274 B         103 kB
+├ ƒ /api/admin/customers                   274 B         103 kB
+├ ƒ /api/admin/electronics                 274 B         103 kB
+├ ƒ /api/admin/electronics/[id]            274 B         103 kB
+├ ƒ /api/admin/notifications               274 B         103 kB
+├ ƒ /api/admin/orders                      274 B         103 kB
+├ ƒ /api/admin/orders/[id]                 274 B         103 kB
+├ ƒ /api/admin/payments                    274 B         103 kB
+├ ƒ /api/admin/preorders                   274 B         103 kB
+├ ƒ /api/admin/preorders/[id]              274 B         103 kB
+├ ƒ /api/admin/reports                     274 B         103 kB
+├ ƒ /api/admin/reviews                     274 B         103 kB
+├ ƒ /api/admin/settings                    274 B         103 kB
+├ ƒ /api/admin/shipments                   274 B         103 kB
+├ ƒ /api/admin/shipments/[id]              274 B         103 kB
+├ ƒ /api/admin/staff                       274 B         103 kB
+├ ƒ /api/admin/staff/[id]                  274 B         103 kB
+├ ƒ /api/admin/tickets                     274 B         103 kB
+├ ƒ /api/auth/forgot-password              274 B         103 kB
+├ ƒ /api/auth/login                        274 B         103 kB
+├ ƒ /api/auth/logout                       274 B         103 kB
+├ ƒ /api/auth/register                     274 B         103 kB
+├ ƒ /api/auth/reset-password               274 B         103 kB
+├ ƒ /api/auth/verify-email                 274 B         103 kB
+├ ƒ /api/cars                              274 B         103 kB
+├ ƒ /api/cars/[slug]                       274 B         103 kB
+├ ƒ /api/cart                              274 B         103 kB
+├ ƒ /api/cart/[itemId]                     274 B         103 kB
+├ ƒ /api/categories                        274 B         103 kB
+├ ƒ /api/contact                           274 B         103 kB
+├ ƒ /api/coupons/validate                  274 B         103 kB
+├ ƒ /api/dashboard                         274 B         103 kB
+├ ƒ /api/electronics                       274 B         103 kB
+├ ƒ /api/electronics/[slug]                274 B         103 kB
+├ ƒ /api/newsletter                        274 B         103 kB
+├ ƒ /api/notifications                     274 B         103 kB
+├ ƒ /api/notifications/[id]                274 B         103 kB
+├ ƒ /api/orders                            274 B         103 kB
+├ ƒ /api/payments/initialize               274 B         103 kB
+├ ƒ /api/payments/verify                   274 B         103 kB
+├ ƒ /api/payments/webhook                  274 B         103 kB
+├ ƒ /api/preorders                         274 B         103 kB
+├ ƒ /api/preorders/[id]                    274 B         103 kB
+├ ƒ /api/profile                           274 B         103 kB
+├ ƒ /api/profile/addresses                 274 B         103 kB
+├ ƒ /api/profile/password                  274 B         103 kB
+├ ƒ /api/reviews                           274 B         103 kB
+├ ƒ /api/tickets                           274 B         103 kB
+├ ƒ /api/tickets/[id]                      274 B         103 kB
+├ ƒ /api/upload                            274 B         103 kB
+├ ƒ /api/wishlist                          274 B         103 kB
+├ ƒ /cars                                2.38 kB         121 kB
+├ ƒ /cars/[slug]                           137 B         124 kB
+├ ƒ /checkout                            5.41 kB         118 kB
+├ ƒ /dashboard                             178 B         106 kB
+├ ƒ /dashboard/cart                      5.85 kB         119 kB
+├ ƒ /dashboard/notifications             5.17 kB         118 kB
+├ ƒ /dashboard/orders                      178 B         106 kB
+├ ƒ /dashboard/orders/[id]               3.11 kB         116 kB
+├ ƒ /dashboard/payments                    178 B         106 kB
+├ ƒ /dashboard/preorders                   178 B         106 kB
+├ ƒ /dashboard/preorders/[id]            4.63 kB         117 kB
+├ ƒ /dashboard/settings                  6.09 kB         119 kB
+├ ƒ /dashboard/tickets                   6.28 kB         119 kB
+├ ƒ /dashboard/tickets/[id]              3.85 kB         117 kB
+├ ƒ /dashboard/wishlist                  1.51 kB         120 kB
+├ ƒ /electronics                         2.38 kB         121 kB
+├ ƒ /electronics/[slug]                    136 B         124 kB
+├ ○ /forgot-password                     3.97 kB         117 kB
+├ ○ /login                               3.84 kB         117 kB
+├ ƒ /payment/callback                    3.12 kB         116 kB
+├ ○ /register                            1.44 kB         132 kB
+├ ○ /reset-password                      1.66 kB         132 kB
+├ ƒ /support                             1.92 kB         132 kB
+├ ○ /verify-email                        3.79 kB         117 kB
+└ ƒ /why-us                                169 B         106 kB
++ First Load JS shared by all             103 kB
+  ├ chunks/1255-d8a1861c775d9bcc.js      46.3 kB
+  ├ chunks/4bd1b696-100b9d70ed4e49c1.js  54.2 kB
+  └ other shared chunks (total)          2.05 kB
+
+
+ƒ Middleware                             40.7 kB
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+
