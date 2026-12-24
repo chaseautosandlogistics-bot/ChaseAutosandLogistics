@@ -59,9 +59,9 @@ async function upsert(db, collection, filter, doc) {
 
 const SUPER_ADMIN = {
   fullName: "Charles Okonkwo",
-  email: "admin@chaseautosandlogistics.com",
+  email: "chaseautosandlogistics@gmail.com",
   phone: "+234 801 234 5678",
-  password: "Admin123!",
+  password: "Chase@2026",
   role: "super_admin", // permissions fall back to ROLE_PERMISSIONS (all)
   status: "active",
 };

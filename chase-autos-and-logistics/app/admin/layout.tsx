@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { redirect } from "next/navigation";
-import { getCurrentAdmin } from "@/lib/auth";
+import { getCurrentAdmin, getCurrentSession } from "@/lib/auth";
 import { resolvePermissions } from "@/lib/session";
 import { PERMISSIONS, ROLE_LABELS, type Permission } from "@/lib/constants";
 import { ToastProvider } from "@/components/providers/ToastProvider";
@@ -41,6 +41,11 @@ export default async function AdminLayout({
 }: {
   children: React.ReactNode;
 }) {
+  const session = await getCurrentSession();
+  if (!session) redirect("/login");
+  // Authenticated non-staff accounts (customers) are denied the admin console.
+  if (session.kind !== "staff") redirect("/dashboard");
+
   const admin = await getCurrentAdmin();
   if (!admin) redirect("/login");
 

@@ -16,6 +16,25 @@ interface LoginResponse {
   redirect: string;
 }
 
+/**
+ * Resolve where a freshly signed-in user should land. Unsafe (external)
+ * targets are ignored, and customers are never sent into the admin console.
+ */
+function resolvePostLoginPath(
+  requested: string | null,
+  kind: "customer" | "staff",
+  fallback: string
+): string {
+  if (!requested || !requested.startsWith("/") || requested.startsWith("//")) {
+    return fallback;
+  }
+  const isAdminPath = requested === "/admin" || requested.startsWith("/admin/");
+  if (kind !== "staff" && isAdminPath) {
+    return fallback;
+  }
+  return requested;
+}
+
 export function LoginForm() {
   const router = useRouter();
   const searchParams = useSearchParams();
@@ -36,7 +55,8 @@ export function LoginForm() {
         body: JSON.stringify({ email, password }),
       });
       toast.success(`Welcome back, ${data.fullName.split(" ")[0]}!`);
-      router.push(redirectQuery || data.redirect || "/dashboard");
+      const fallback = data.redirect || "/dashboard";
+      router.push(resolvePostLoginPath(redirectQuery, data.kind, fallback));
       router.refresh();
     } catch (error) {
       toast.error((error as Error).message);
