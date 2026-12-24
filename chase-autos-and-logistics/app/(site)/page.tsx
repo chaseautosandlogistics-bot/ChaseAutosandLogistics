@@ -1,5 +1,5 @@
-import type { Metadata } from "next";
 import { HomeHero } from "@/components/home/HomeHero";
+import { buildMetadata } from "@/lib/seo";
 import { CategoryShowcase } from "@/components/home/CategoryShowcase";
 import { FeaturedSection } from "@/components/home/FeaturedSection";
 import { LatestSection } from "@/components/home/LatestSection";
@@ -9,11 +9,20 @@ import { Testimonials } from "@/components/home/Testimonials";
 import { CtaBand } from "@/components/home/CtaBand";
 import { getFeaturedProducts, getLatestProducts } from "@/services/catalog";
 
-export const metadata: Metadata = {
+export const metadata = buildMetadata({
   title: "Drive Smart. Live Better.",
   description:
     "Buy imported vehicles, EVs, smart cars and premium electronics in Nigeria. Verified imports, secure Paystack payments, flexible preorders and nationwide delivery.",
-};
+  path: "/",
+  keywords: [
+    "buy cars Nigeria",
+    "imported vehicles",
+    "electric vehicles",
+    "smart cars",
+    "premium electronics",
+    "Chase Autos and Logistics",
+  ],
+});
 
 export default async function HomePage() {
   const [featured, latestCars, latestElectronics] = await Promise.all([

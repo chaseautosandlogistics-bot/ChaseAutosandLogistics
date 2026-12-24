@@ -1,28 +1,65 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
+import { JsonLd } from "@/components/seo/JsonLd";
+import {
+  SITE_URL,
+  SITE_NAME,
+  SITE_LOCALE,
+  DEFAULT_DESCRIPTION,
+  DEFAULT_KEYWORDS,
+  OG_IMAGE,
+  LOGO,
+  organizationJsonLd,
+  websiteJsonLd,
+} from "@/lib/seo";
+
+const SITE_TITLE = "Chase Autos and Logistics — Drive Smart. Live Better.";
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: {
-    default: "Chase Autos and Logistics — Drive Smart. Live Better.",
+    default: SITE_TITLE,
     template: "%s | Chase Autos and Logistics",
   },
-  description:
-    "Chase Autos and Logistics is a premium marketplace for imported vehicles, smart cars, EVs, luxury cars, SUVs and sedans, alongside laptops, smartphones, smartwatches, gaming consoles and smart home devices.",
-  keywords: [
-    "Chase Autos and Logistics",
-    "imported cars",
-    "electric vehicles",
-    "luxury cars",
-    "electronics",
-    "smart home",
-    "Nigeria",
-  ],
-  metadataBase: new URL(process.env.NEXT_PUBLIC_APP_URL || "http://localhost:3000"),
+  description: DEFAULT_DESCRIPTION,
+  keywords: DEFAULT_KEYWORDS,
+  applicationName: SITE_NAME,
+  authors: [{ name: SITE_NAME, url: SITE_URL }],
+  creator: SITE_NAME,
+  publisher: SITE_NAME,
+  category: "shopping",
+  formatDetection: { email: false, address: false, telephone: false },
+  icons: {
+    icon: [{ url: LOGO, type: "image/svg+xml" }],
+    shortcut: LOGO,
+    apple: LOGO,
+  },
+  manifest: "/manifest.webmanifest",
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
   openGraph: {
-    title: "Chase Autos and Logistics — Drive Smart. Live Better.",
-    description:
-      "Premium imported vehicles and electronics marketplace. Buy or preorder with secure Paystack payments.",
     type: "website",
+    url: SITE_URL,
+    siteName: SITE_NAME,
+    title: SITE_TITLE,
+    description: DEFAULT_DESCRIPTION,
+    locale: SITE_LOCALE,
+    images: [{ url: OG_IMAGE, width: 1200, height: 630, alt: SITE_TITLE }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: SITE_TITLE,
+    description: DEFAULT_DESCRIPTION,
+    images: [OG_IMAGE],
   },
 };
 
@@ -50,6 +87,7 @@ export default function RootLayout({
         />
       </head>
       <body className="min-h-screen bg-white font-sans text-navy-900">
+        <JsonLd data={[organizationJsonLd(), websiteJsonLd()]} />
         {children}
       </body>
     </html>

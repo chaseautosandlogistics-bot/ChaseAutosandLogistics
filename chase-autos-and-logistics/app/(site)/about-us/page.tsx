@@ -1,4 +1,3 @@
-import type { Metadata } from "next";
 import Link from "next/link";
 import {
   Award,
@@ -19,14 +18,23 @@ import { Button } from "@/components/ui/Button";
 import { PageHero } from "@/components/marketing/PageHero";
 import { StatGrid } from "@/components/marketing/StatGrid";
 import { ValueGrid } from "@/components/marketing/ValueGrid";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { buildMetadata, breadcrumbJsonLd } from "@/lib/seo";
 import { getSettingsSafe } from "@/lib/queries";
 import { initials } from "@/lib/utils";
 
-export const metadata: Metadata = {
+export const metadata = buildMetadata({
   title: "About Us",
   description:
     "Learn about Chase Autos and Logistics — Nigeria's trusted marketplace for imported vehicles, smart cars, EVs and premium electronics.",
-};
+  path: "/about-us",
+  keywords: [
+    "about Chase Autos and Logistics",
+    "trusted car dealer Nigeria",
+    "imported vehicles Lagos",
+    "premium electronics Nigeria",
+  ],
+});
 
 const CORE_VALUES = [
   {
@@ -115,6 +123,12 @@ export default async function AboutUsPage() {
 
   return (
     <>
+      <JsonLd
+        data={breadcrumbJsonLd([
+          { name: "Home", url: "/" },
+          { name: "About Us", url: "/about-us" },
+        ])}
+      />
       <PageHero
         eyebrow="About Chase Autos and Logistics"
         title="Driving Nigeria forward with premium imports and trusted service"

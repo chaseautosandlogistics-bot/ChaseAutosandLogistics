@@ -1,5 +1,6 @@
-import type { Metadata } from "next";
 import { Suspense } from "react";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { buildMetadata, breadcrumbJsonLd } from "@/lib/seo";
 import Link from "next/link";
 import { CatalogFilters } from "@/components/catalog/CatalogFilters";
 import { ProductGrid } from "@/components/catalog/ProductGrid";
@@ -11,11 +12,21 @@ import {
   parseCatalogFilters,
 } from "@/services/catalog";
 
-export const metadata: Metadata = {
+export const metadata = buildMetadata({
   title: "Cars for sale",
   description:
     "Browse verified imported vehicles, smart cars, electric vehicles, luxury automobiles, SUVs and sedans. Filter by category, brand, condition and price.",
-};
+  path: "/cars",
+  keywords: [
+    "cars for sale in Nigeria",
+    "imported cars",
+    "electric cars",
+    "luxury cars Lagos",
+    "SUVs for sale",
+    "sedans",
+    "Chase Autos and Logistics",
+  ],
+});
 
 export default async function CarsPage({
   searchParams,
@@ -42,6 +53,12 @@ export default async function CarsPage({
 
   return (
     <div className="bg-brand-light/60">
+      <JsonLd
+        data={breadcrumbJsonLd([
+          { name: "Home", url: "/" },
+          { name: "Cars", url: "/cars" },
+        ])}
+      />
       <div className="container-page py-10 lg:py-14">
         <Breadcrumbs items={[{ label: "Cars" }]} />
 

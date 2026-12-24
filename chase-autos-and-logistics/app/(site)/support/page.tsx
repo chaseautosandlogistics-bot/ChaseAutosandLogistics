@@ -1,4 +1,3 @@
-import type { Metadata } from "next";
 import {
   MessageCircle,
   Mail,
@@ -10,13 +9,22 @@ import { Button } from "@/components/ui/Button";
 import { PageHero } from "@/components/marketing/PageHero";
 import { FaqAccordion, type FaqItem } from "@/components/marketing/FaqAccordion";
 import { ContactForm } from "@/components/marketing/ContactForm";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { buildMetadata, breadcrumbJsonLd, faqJsonLd } from "@/lib/seo";
 import { getSettingsSafe } from "@/lib/queries";
 
-export const metadata: Metadata = {
+export const metadata = buildMetadata({
   title: "Support",
   description:
     "Get help with your Chase Autos and Logistics orders, deliveries and preorders. Track orders, reach our team or open a support ticket.",
-};
+  path: "/support",
+  keywords: [
+    "Chase Autos support",
+    "track order Nigeria",
+    "car delivery help",
+    "customer support Lagos",
+  ],
+});
 
 const FAQS: FaqItem[] = [
   {
@@ -97,6 +105,15 @@ export default async function SupportPage() {
 
   return (
     <>
+      <JsonLd
+        data={[
+          breadcrumbJsonLd([
+            { name: "Home", url: "/" },
+            { name: "Support", url: "/support" },
+          ]),
+          faqJsonLd(FAQS),
+        ]}
+      />
       <PageHero
         eyebrow="Support Centre"
         title="We're here to help, every step of the way"

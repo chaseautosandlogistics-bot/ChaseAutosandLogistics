@@ -1,4 +1,3 @@
-import type { Metadata } from "next";
 import {
   BadgeCheck,
   CalendarClock,
@@ -17,12 +16,21 @@ import { Rating } from "@/components/ui/Feedback";
 import { PageHero } from "@/components/marketing/PageHero";
 import { ValueGrid } from "@/components/marketing/ValueGrid";
 import { ProcessSteps } from "@/components/marketing/ProcessSteps";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { buildMetadata, breadcrumbJsonLd } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata = buildMetadata({
   title: "Why Choose Us",
   description:
     "Discover why customers trust Chase Autos and Logistics: verified inventory, transparent pricing, secure Paystack payments, nationwide delivery and after-sales support.",
-};
+  path: "/why-us",
+  keywords: [
+    "why choose Chase Autos",
+    "trusted car marketplace Nigeria",
+    "secure car payments Nigeria",
+    "nationwide vehicle delivery",
+  ],
+});
 
 const REASONS = [
   {
@@ -127,6 +135,12 @@ const TESTIMONIALS = [
 export default function WhyUsPage() {
   return (
     <>
+      <JsonLd
+        data={breadcrumbJsonLd([
+          { name: "Home", url: "/" },
+          { name: "Why Choose Us", url: "/why-us" },
+        ])}
+      />
       <PageHero
         eyebrow="Why Chase Autos and Logistics"
         title="Premium inventory, honest service, zero guesswork"

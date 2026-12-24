@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Chase Autos and Logistics">
+  <defs>
+    <linearGradient id="ca-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B2144" />
+      <stop offset="1" stop-color="#071B3A" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#ca-bg)" />
+  <path d="M0 404 Q256 296 512 404 L512 512 L0 512 Z" fill="#ED101B" opacity="0.16" />
+  <text x="50%" y="50%" text-anchor="middle" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="248" font-weight="800" letter-spacing="-8" fill="#FFFFFF">CA</text>
+  <rect x="148" y="384" width="216" height="18" rx="9" fill="#ED101B" />
+</svg>

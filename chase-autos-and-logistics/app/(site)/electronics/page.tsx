@@ -1,9 +1,10 @@
-import type { Metadata } from "next";
 import { Suspense } from "react";
 import Link from "next/link";
 import { CatalogFilters } from "@/components/catalog/CatalogFilters";
 import { ProductGrid } from "@/components/catalog/ProductGrid";
 import { Breadcrumbs } from "@/components/catalog/Breadcrumbs";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { buildMetadata, breadcrumbJsonLd } from "@/lib/seo";
 import {
   getBrands,
   getCategories,
@@ -11,11 +12,19 @@ import {
   parseCatalogFilters,
 } from "@/services/catalog";
 
-export const metadata: Metadata = {
+export const metadata = buildMetadata({
   title: "Electronics for sale",
   description:
     "Shop premium electronics — laptops, smartphones, smartwatches, gaming consoles, accessories and smart home devices. Filter by category, brand and price.",
-};
+  path: "/electronics",
+  keywords: [
+    "buy electronics Nigeria",
+    "laptops for sale Lagos",
+    "smartphones Nigeria",
+    "smart home devices",
+    "gaming consoles Nigeria",
+  ],
+});
 
 export default async function ElectronicsPage({
   searchParams,
@@ -45,6 +54,12 @@ export default async function ElectronicsPage({
 
   return (
     <div className="bg-brand-light/60">
+      <JsonLd
+        data={breadcrumbJsonLd([
+          { name: "Home", url: "/" },
+          { name: "Electronics", url: "/electronics" },
+        ])}
+      />
       <div className="container-page py-10 lg:py-14">
         <Breadcrumbs items={[{ label: "Electronics" }]} />
 
